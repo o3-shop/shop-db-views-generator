@@ -4,6 +4,11 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/)
 and this project adheres to [Semantic Versioning](http://semver.org/).
 
+## [unreleased]
+
+### Added
+- Public layout: find the shop bootstrap in `vendor/o3-shop/shop-ce` when there is no `source/` copy.
+
 ## [v1.0.0] - 2023-03-05
 
 # [O3-Shop]
