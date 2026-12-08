@@ -37,6 +37,10 @@ if (!empty($bootstrapFileName)) {
         }
         $bootstrapFileName = '../' . $bootstrapFileName;
     }
+    // public layout: no source/ copy, the shop stays in vendor/o3-shop/shop-ce next to this package
+    if (!file_exists($bootstrapFileName) && file_exists(__DIR__ . '/../shop-ce/source/bootstrap.php')) {
+        $bootstrapFileName = __DIR__ . '/../shop-ce/source/bootstrap.php';
+    }
 }
 
 if (!(file_exists($bootstrapFileName) && !is_dir($bootstrapFileName))) {
